@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FreshMart Grocery Delivery System
 
 A command-line grocery delivery management system written in plain Java (no external
@@ -120,3 +121,7 @@ To reset the system to its starting state, close the program and delete the `dat
 - "Processing" is an assumed intermediate order status between Placed and Out for Delivery
 - Customers log in with their NIC only; the administrator uses a fixed username and password
 - Notifications are simulated on screen and kept for the current session only
+=======
+# FreshMart-Grocery-Delivery-System
+CLI Java project built for Grocery Delivery Service by using relavant Object Oriented Programming concepts,Data Structures, Algorithms and relavant patterns as best practices.
+>>>>>>> a7d1cc5a2f0a679eeb0bc3e5958ccab57f0c2054
