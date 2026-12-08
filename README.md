@@ -5,7 +5,7 @@ A command-line grocery delivery management system written in plain Java (no exte
 libraries or frameworks). Built for the Kingston University Programming III - Patterns
 and Algorithms module, Coursework 2.
 
-- **Student ID prefix:** every class, interface and enum is named `_2703095_...`
+- **Student ID prefix:** every class, interface and enum is named `_XXXXXXXX_...`
 - **Language:** Java (compiles with JDK )
 - **Interface:** command line (CLI)
 - **Storage:** CSV files in the `data/` folder (no database)
